@@ -9,8 +9,26 @@
 * [Roadmap](https://github.com/anton-martyniuk/modern/wiki/Roadmap)
 
 * [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
-> * [List of methods](https://github.com/anton-martyniuk/modern/wiki/Repositories#list-of-methods)
-> * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories#ef-core)
-> * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories#dapper)
+> * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
+> * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
+> * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
+
+* [Services](https://github.com/anton-martyniuk/modern/wiki/Services)
+> * [Without caching](https://github.com/anton-martyniuk/modern/wiki/Services-without-caching)
+> * [With caching](https://github.com/anton-martyniuk/modern/wiki/Services-with-caching)
+> * [In memory](https://github.com/anton-martyniuk/modern/wiki/Services-in-memory)
+
+* [CQRS](https://github.com/anton-martyniuk/modern/wiki/CQRS)
+> * [Without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
+> * [With caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-with-caching)
+
+* [Controllers](https://github.com/anton-martyniuk/modern/wiki/Controllers)
+> * [With and without caching](https://github.com/anton-martyniuk/modern/wiki/Controllers-with-and-without-caching)
+> * [CQRS](https://github.com/anton-martyniuk/modern/wiki/Controllers-CQRS)
+> * [In memory](https://github.com/anton-martyniuk/modern/wiki/Controllers-in-memory)
+
+* OData Controllers
+> * [With and without caching](https://github.com/anton-martyniuk/modern/wiki/OData-controllers)
+> * [In memory](https://github.com/anton-martyniuk/modern/wiki/OData-controllers-in-memory)
 
 
