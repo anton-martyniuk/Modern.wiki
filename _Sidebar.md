@@ -9,8 +9,8 @@
 * [Roadmap](https://github.com/anton-martyniuk/modern/wiki/Roadmap)
 
 * [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
-> * [List of methods](https://github.com/anton-martyniuk/modern/wiki/Repositories#list-of-methods)
-> * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories#ef-core)
-> * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories#dapper)
+  * [List of methods](https://github.com/anton-martyniuk/modern/wiki/Repositories#list-of-methods)
+  * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories#ef-core)
+  * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories#dapper)
 
 
