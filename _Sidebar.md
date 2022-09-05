@@ -9,6 +9,7 @@
 * [Roadmap](https://github.com/anton-martyniuk/modern/wiki/Roadmap)
 
 * [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
+> * [IModernQueryRepository](https://github.com/anton-martyniuk/modern/wiki/IModernQueryRepository)
 > * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
 > * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
