@@ -144,5 +144,48 @@ Both methods retrieve an entity by the given filtering expression.\
 The main difference between them is that `FirstOrDefaultAsync` methods retrieves the first entity found in the data store, while `SingleOrDefaultAsync` check if items exists twice in the data store to make sure entity is contained only once.\
 :warning: `SingleOrDefaultAsync` performs full scan (or full index scan) of the database table (or collection) to make sure entity is contained only once. While `FirstOrDefaultAsync` stops scanning the database when a first matching entity is found.
 
+Example:
+```csharp
+var firstEntity = await _repository.FirstOrDefaultAsync(x => x.City == "London");
+var singleEntity = await _repository.SingleOrDefaultAsync(x => x.City == "London");
+```
+
+`IModernQueryRepository<TEntity, TId>` has the following methods to **get multiple entities**:
+```csharp
+/// <summary>
+/// Returns all entities from the data store that match the given <paramref name="predicate"/>
+/// </summary>
+/// <param name="predicate">A function to test each element for condition</param>
+/// <param name="includeQuery">Expression that describes included entities</param>
+/// <param name="cancellationToken">A <see cref="CancellationToken"/> to observe while waiting for the task to complete</param>
+/// <exception cref="ArgumentNullException">Thrown if provided predicate is null</exception>
+/// <exception cref="RepositoryErrorException">Thrown if an error occurred while retrieving entities from the data store</exception>
+/// <returns>A list of entities that match the condition</returns>
+Task<IEnumerable<TEntity>> WhereAsync(Expression<Func<TEntity, bool>> predicate, EntityIncludeQuery<TEntity>? includeQuery = null, CancellationToken cancellationToken = default);
+
+/// <summary>
+/// Returns certain amount of paged entities from the data store that match the given <paramref name="predicate"/>
+/// </summary>
+/// <param name="predicate">A function to test each element for condition</param>
+/// <param name="pageNumber">Page number. Entities to skip = (pageNumber - 1) * pageSize</param>
+/// <param name="pageSize">The total number of items to select</param>
+/// <param name="includeQuery">Expression that describes included entities</param>
+/// <param name="cancellationToken">A <see cref="CancellationToken"/> to observe while waiting for the task to complete</param>
+/// <exception cref="ArgumentNullException">Thrown if provided predicate is null</exception>
+/// <exception cref="RepositoryErrorException">Thrown if an error occurred while retrieving entities from the data store</exception>
+/// <returns>A list of entities that match the condition</returns>
+Task<PagedResult<TEntity>> WhereAsync(Expression<Func<TEntity, bool>> predicate, int pageNumber, int pageSize, EntityIncludeQuery<TEntity>? includeQuery = null, CancellationToken cancellationToken = default);
+```
+
+Both methods retrieve multiple entities by the given filtering expression. The second method supports paged filtering: a user must provide a page number and page size in order to retrieve a portion of filtered entites.
+
+Example:
+```csharp
+var entities = await _repository.WhereAsync(x => x.Country == "USA");
+var pagedResult = await _repository.WhereAsync(x => x.Country == "USA", 2, 50);
+```
+
 
 EntityIncludeQuery
+
+AsQueryable - refer to specific implementation to see if it is supported
