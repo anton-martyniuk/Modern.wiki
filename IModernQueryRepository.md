@@ -38,10 +38,14 @@ Task<TEntity?> TryGetByIdAsync(TId id, EntityIncludeQuery<TEntity>? includeQuery
 
 The main difference between them is that `GetByIdAsync` methods throws `EntityNotFoundException` when entity is not found in the data store, while `TryGetByIdAsync` returns `null` when entity is not found.
 
+`EntityIncludeQuery<TEntity>` is an expression that describes included entities. Refer to a specific repository implementation to see if this expression is supported.
+
 Example:
 ```csharp
 var entity = await _repository.GetByIdAsync(1);
 var nullableEntity = await _repository.TryGetByIdAsync(1);
+
+var entityWithProduct = await _repository.GetByIdAsync(1, new EntityIncludeQuery(x => x.Product));
 ```
 
 `IModernQueryRepository<TEntity, TId>` has the following method to **get all entities**:
@@ -185,7 +189,26 @@ var entities = await _repository.WhereAsync(x => x.Country == "USA");
 var pagedResult = await _repository.WhereAsync(x => x.Country == "USA", 2, 50);
 ```
 
+`IModernQueryRepository<TEntity, TId>` has a special method to **return IQueryable**:
+```csharp
+/// <summary>
+/// Returns <see cref="IQueryable{TEntity}"/> implementation
+/// </summary>
+/// <remarks>
+/// IMPORTANT: The members of the returned <see cref="IQueryable{TEntity}"/> instance can throw implementation specific exceptions.<br/>
+/// AsQueryable supports synchronous and asynchronous operations depending on implementation.<br/>
+/// Some implementations may not support this operation at all
+/// </remarks>
+/// <exception cref="RepositoryErrorException">Thrown if an error occurred while retrieving entities from the data store</exception>
+/// <returns>The object typed as <see cref="IQueryable{TEntity}"/></returns>
+IQueryable<TEntity> AsQueryable();
+```
 
-EntityIncludeQuery
+This method is designed for a possibility to chain a query outside of a Repository.
 
-AsQueryable - refer to specific implementation to see if it is supported
+Example:
+```csharp
+var entities = await _repository.AsQueryable(x => x.City == "London").OrderBy(x => x.Population).ToListAsync();
+```
+
+Refer to a specific repository implementation to see if this method is supported.
