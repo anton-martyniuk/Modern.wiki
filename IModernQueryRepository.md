@@ -189,7 +189,7 @@ var entities = await _repository.WhereAsync(x => x.Country == "USA");
 var pagedResult = await _repository.WhereAsync(x => x.Country == "USA", 2, 50);
 ```
 
-`IModernQueryRepository<TEntity, TId>` has a special method to **return IQueryable**:
+`IModernQueryRepository<TEntity, TId>` has a special method that **returns IQueryable**:
 ```csharp
 /// <summary>
 /// Returns <see cref="IQueryable{TEntity}"/> implementation
