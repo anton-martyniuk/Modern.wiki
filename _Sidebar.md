@@ -10,6 +10,7 @@
 
 * [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 > * [Query data](https://github.com/anton-martyniuk/modern/wiki/Repository-Query-data)
+> * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/Repository-CRUD-Data)
 > * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
 > * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
