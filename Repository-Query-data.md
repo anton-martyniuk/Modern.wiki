@@ -43,8 +43,8 @@ The main difference between them is that `GetByIdAsync` methods throws `EntityNo
 
 Example:
 ```csharp
-var entity = await _repository.GetByIdAsync(1);
-var nullableEntity = await _repository.TryGetByIdAsync(1);
+var entity = await repository.GetByIdAsync(1);
+var nullableEntity = await repository.TryGetByIdAsync(1);
 
 var entityWithProduct = await _repository.GetByIdAsync(1, new EntityIncludeQuery(x => x.Product));
 ```
@@ -64,7 +64,7 @@ Task<IEnumerable<TEntity>> GetAllAsync(EntityIncludeQuery<TEntity>? includeQuery
 
 Example:
 ```csharp
-var entities = await _repository.GetAllAsync();
+var entities = await repository.GetAllAsync();
 ```
 
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get count of entities**:
@@ -94,10 +94,10 @@ Task<long> CountAsync(Expression<Func<TEntity, bool>> predicate, EntityIncludeQu
 Example:
 ```csharp
 // Get count of all entities
-var entities = await _repository.CountAsync();
+var entities = await repository.CountAsync();
 
 // Get count of filtered entities
-var entities = await _repository.CountAsync(x => x.Price > 500);
+var entities = await repository.CountAsync(x => x.Price > 500);
 ```
 
 `IModernQueryRepository<TEntity, TId>` has the following method to **check entity for existence**:
@@ -116,7 +116,7 @@ Task<bool> ExistsAsync(Expression<Func<TEntity, bool>> predicate, EntityIncludeQ
 
 Example:
 ```csharp
-var exists = await _repository.ExistsAsync(x => x.City == "London");
+var exists = await repository.ExistsAsync(x => x.City == "London");
 ```
 
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get one entity**:
@@ -152,8 +152,8 @@ The main difference between them is that `FirstOrDefaultAsync` methods retrieves
 
 Example:
 ```csharp
-var firstEntity = await _repository.FirstOrDefaultAsync(x => x.City == "London");
-var singleEntity = await _repository.SingleOrDefaultAsync(x => x.City == "London");
+var firstEntity = await repository.FirstOrDefaultAsync(x => x.City == "London");
+var singleEntity = await repository.SingleOrDefaultAsync(x => x.City == "London");
 ```
 
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get multiple entities**:
@@ -187,8 +187,8 @@ Both methods retrieve multiple entities by the given filtering expression. The s
 
 Example:
 ```csharp
-var entities = await _repository.WhereAsync(x => x.Country == "USA");
-var pagedResult = await _repository.WhereAsync(x => x.Country == "USA", 2, 50);
+var entities = await repository.WhereAsync(x => x.Country == "USA");
+var pagedResult = await repository.WhereAsync(x => x.Country == "USA", 2, 50);
 ```
 
 `IModernQueryRepository<TEntity, TId>` has a special method that **returns IQueryable**:
@@ -210,7 +210,7 @@ This method is designed for a possibility to chain a query outside of a Reposito
 
 Example:
 ```csharp
-var entities = await _repository.AsQueryable(x => x.City == "London").OrderBy(x => x.Population).ToListAsync();
+var entities = await repository.AsQueryable(x => x.City == "London").OrderBy(x => x.Population).ToListAsync();
 ```
 
 Refer to a specific repository implementation to see if this method is supported.
