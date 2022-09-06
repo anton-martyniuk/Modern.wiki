@@ -1,3 +1,4 @@
+The following repository interface is used for querying data:
 ```csharp
 public interface IModernQueryRepository<TEntity, in TId>
     where TEntity : class
