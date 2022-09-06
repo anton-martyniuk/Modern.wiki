@@ -15,12 +15,12 @@
 > * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
 
-* Repositories for SQL databases
+* [Repositories for SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 > * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
 > * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
 
-* Repositories for NO SQL databases
+* [Repositories for NO SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
 
 * [Services](https://github.com/anton-martyniuk/modern/wiki/Services)
