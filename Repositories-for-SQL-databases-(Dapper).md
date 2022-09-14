@@ -30,3 +30,32 @@ public class AirplaneDapperMapping : DapperEntityMapping<AirplaneDbo>
     }
 }
 ```
+
+---
+
+Modern generic repositories are flexible, easily changeable and extendable. New methods can be added to repository as well as each method can be overriden.
+
+The following interfaces can be inherited from:
+```csharp
+IModernCrudRepository<TEntity, TId>
+IModernQueryRepository<TEntity, TId>
+```
+Or inherit from a combined interface:
+```csharp
+IModernRepository<TEntity, TId> : IModernCrudRepository<TEntity, TId>, IModernQueryRepository<TEntity, TId>
+```
+
+Lets have a look at example of inheritance from **ModernDapperRepository**:
+```csharp
+public interface IAirplaneDapperRepository : IModernRepository<AirplaneDbo, long>
+{
+}
+
+public class AirplaneDapperRepository : ModernDapperRepository<AirplaneDapperMapping, AirplaneDbo, long>, IAirplaneDapperRepository
+{
+    public AirplaneDapperRepository(IDbConnectionFactory connectionFactory, AirplaneDapperMapping mapping, IQueryProviderFactory factory)
+        : base(connectionFactory, mapping, factory)
+    {
+    }
+}
+```
