@@ -11,7 +11,7 @@
 * [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 > * [Query data](https://github.com/anton-martyniuk/modern/wiki/Repository-Query-data)
 > * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/Repository-CRUD-Data)
-> * How to inherit from Repo: TODO
+> * [Extend repository](https://github.com/anton-martyniuk/modern/wiki/Repository-inheritance)
 
 * [Repositories for SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 > * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
