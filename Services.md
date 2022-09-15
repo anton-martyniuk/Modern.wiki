@@ -1,44 +1,12 @@
-Modern generic service is divided into 2 interfaces: `IModernQueryService<TEntityDto, TEntityDbo, TId>` and `IModernCrudService<TEntityDto, TEntityDbo, TId>`.
-`IModernQueryService` has the following methods:
-```csharp
-Task<TEntityDto> GetByIdAsync(TId id, CancellationToken cancellationToken = default);
+The following Modern generic services are available:
+* Service without Cache
+* Service with Cache
+* In Memory Service
 
-Task<TEntityDto?> TryGetByIdAsync(TId id, CancellationToken cancellationToken = default);
+**Service with and without Cache** implement `IModernService<TEntityDto, TEntityDbo, TId>` interface, which in order inherits from 2 interfaces: `IModernQueryService<TEntityDto, TEntityDbo, TId>` and `IModernCrudService<TEntityDto, TEntityDbo, TId>`.
 
-Task<List<TEntityDto>> GetAllAsync(CancellationToken cancellationToken = default);
+`IModernQueryService` provides methods to query data from the repository. `IModernCrudService` provides methods to insert, update, delete data in the repository.
 
-Task<long> CountAsync(CancellationToken cancellationToken = default);
+**In Memory Service** implements `IModernInMemoryService<TEntityDto, TEntityDbo, TId>` interface, which in order inherits from 2 interfaces: `IModernQueryInMemoryService<TEntityDto, TEntityDbo, TId>` and `IModernCrudInMemoryService<TEntityDto, TId>`.
 
-Task<long> CountAsync(Expression<Func<TEntityDbo, bool>> predicate, CancellationToken cancellationToken = default);
-
-Task<bool> ExistsAsync(Expression<Func<TEntityDbo, bool>> predicate, CancellationToken cancellationToken = default);
-
-Task<TEntityDto?> FirstOrDefaultAsync(Expression<Func<TEntityDbo, bool>> predicate, CancellationToken cancellationToken = default);
-
-Task<TEntityDto?> SingleOrDefaultAsync(Expression<Func<TEntityDbo, bool>> predicate, CancellationToken cancellationToken = default);
-
-Task<List<TEntityDto>> WhereAsync(Expression<Func<TEntityDbo, bool>> predicate, CancellationToken cancellationToken = default);
-
-Task<PagedResult<TEntityDto>> WhereAsync(Expression<Func<TEntityDbo, bool>> predicate, int pageNumber, int pageSize, CancellationToken cancellationToken = default);
-
-IQueryable<TEntityDbo> AsQueryable();
-```
-
-`IModernCrudService` has the following methods:
-```csharp
-Task<TEntityDto> CreateAsync(TEntityDto entity, CancellationToken cancellationToken = default);
-
-Task<List<TEntityDto>> CreateAsync(List<TEntityDto> entities, CancellationToken cancellationToken = default);
-
-Task<TEntityDto> UpdateAsync(TId id, TEntityDto entity, CancellationToken cancellationToken = default);
-
-Task<List<TEntityDto>> UpdateAsync(List<TEntityDto> entities, CancellationToken cancellationToken = default);
-
-Task<TEntityDto> UpdateAsync(TId id, Action<TEntityDto> update, CancellationToken cancellationToken = default);
-
-Task<bool> DeleteAsync(TId id, CancellationToken cancellationToken = default);
-
-Task<bool> DeleteAsync(List<TId> ids, CancellationToken cancellationToken = default);
-
-Task<TEntityDto> DeleteAndReturnAsync(TId id, CancellationToken cancellationToken = default);
-```
+`IModernQueryInMemoryService` provides methods to query data from the in-memory cache. `IModernCrudInMemoryService` provides methods to insert, update, delete data in the repository and in in-memory cache.
