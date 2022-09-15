@@ -3,7 +3,7 @@ The following Modern generic services are available:
 * Service with Cache
 * In Memory Service
 
-**Service with and without Cache** implement `IModernService<TEntityDto, TEntityDbo, TId>` interface, which in order inherits from 2 interfaces: `IModernQueryService<TEntityDto, TEntityDbo, TId>` and `IModernCrudService<TEntityDto, TEntityDbo, TId>`.
+**Service with and without Cache** implement `IModernService<TEntityDto, TEntityDbo, TId>` interface, which in order inherits from 2 interfaces: `IModernQueryService<TEntityDto, TEntityDbo, TId>` and `IModernCrudService<TEntityDto, TId>`.
 
 `IModernQueryService` provides methods to query data from the repository. `IModernCrudService` provides methods to insert, update, delete data in the repository.
 
