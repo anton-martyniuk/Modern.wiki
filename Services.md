@@ -20,4 +20,4 @@ Create, update, delete methods - add items into cache, update and delete them ac
 `IModernQueryInMemoryService` provides methods to query data from the in-memory cache. `IModernCrudInMemoryService` provides methods to insert, update, delete data in the repository and in in-memory cache.
 
 `IModernInMemoryService<TEntityDto, TEntityDbo, TId>` has the following implementation:
-`public class ModernInMemoryService<TEntityDto, TEntityDbo, TId>`
+* `public class ModernInMemoryService<TEntityDto, TEntityDbo, TId>`
