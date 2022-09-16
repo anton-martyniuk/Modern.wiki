@@ -22,13 +22,15 @@
 > * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
 
 * [Services](https://github.com/anton-martyniuk/modern/wiki/Services)
+> * [How to use without caching](https://github.com/anton-martyniuk/modern/wiki/Services-without-caching)
+> * [How to use with caching](https://github.com/anton-martyniuk/modern/wiki/Services-with-caching)
 > * [Query data](https://github.com/anton-martyniuk/modern/wiki/Service-Query-data)
 > * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/Service-CRUD-Data)
 
-* [Types of services](https://github.com/anton-martyniuk/modern/wiki/Services)
-> * [Without caching](https://github.com/anton-martyniuk/modern/wiki/Services-without-caching)
-> * [With caching](https://github.com/anton-martyniuk/modern/wiki/Services-with-caching)
-> * [In memory](https://github.com/anton-martyniuk/modern/wiki/Services-in-memory)
+* [In Memory Services](https://github.com/anton-martyniuk/modern/wiki/Services)
+> * [How to use](https://github.com/anton-martyniuk/modern/wiki/Services-in-memory)
+> * [Query data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-Query-data)
+> * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-CRUD-Data)
 
 * [CQRS](https://github.com/anton-martyniuk/modern/wiki/CQRS)
 > * [Without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
