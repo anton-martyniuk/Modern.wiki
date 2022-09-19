@@ -11,7 +11,7 @@
 5. [Repositories](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 * [Query data](https://github.com/anton-martyniuk/modern/wiki/Repository-Query-data)
 * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/Repository-CRUD-Data)
-* [Extend repository](https://github.com/anton-martyniuk/modern/wiki/Repository-inheritance)
+* [Override repository](https://github.com/anton-martyniuk/modern/wiki/Repository-inheritance)
 
 6. [Repositories for SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
@@ -26,11 +26,13 @@
 * [How to use with caching](https://github.com/anton-martyniuk/modern/wiki/Services-with-caching)
 * [Query data](https://github.com/anton-martyniuk/modern/wiki/Service-Query-data)
 * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/Service-CRUD-Data)
+* [Override service](https://github.com/anton-martyniuk/Modern/wiki/Services-inheritance)
 
 9. [In Memory Services](https://github.com/anton-martyniuk/modern/wiki/Services)
 * [How to use](https://github.com/anton-martyniuk/modern/wiki/Services-in-memory)
 * [Query data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-Query-data)
 * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-CRUD-Data)
+// TODO: override in-memory service
 
 10. [CQRS](https://github.com/anton-martyniuk/modern/wiki/CQRS)
 * [Without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
