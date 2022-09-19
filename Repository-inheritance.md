@@ -1,6 +1,6 @@
 Modern generic repositories are flexible, easily changeable and extendable. New methods can be added to repository as well as each method can be overriden.
 
-The following interfaces can be inherited from:
+Inherite from the following interfaces:
 ```csharp
 IModernCrudRepository<TEntity, TId>
 IModernQueryRepository<TEntity, TId>
