@@ -41,3 +41,33 @@ public class AirplaneService : ModernService<AirplaneDto, AirplaneDbo, long, IMo
     }
 }
 ```
+
+Lets have a look at example of inheritance from **Service with caching**:
+```csharp
+public interface IAirplaneCachedService : IModernService<AirplaneDto, AirplaneDbo, long>
+{
+}
+
+public class AirplaneCachedService : ModernCachedService<AirplaneDto, AirplaneDbo, long>, IAirplaneCachedService
+{
+    private readonly IMapper _mapper;
+
+    public AirplaneCachedService(IModernService<AirplaneDto, AirplaneDbo, long> service, IModernCache<AirplaneDto, long> cache,
+        ILogger<AirplaneCachedService> logger, IMapper mapper)
+        : base(service, cache, logger)
+    {
+        _mapper = mapper;
+    }
+
+    // Override GetEntityId
+    protected override long GetEntityId(AirplaneDto entityDto) => entityDto.Id;
+    
+    // Override CreateAsync
+    public override async Task<AirplaneDbo> CreateAsync(AirplaneDto entity, CancellationToken cancellationToken = default)
+    {
+        var entityDto = _mapper.Map<AirplaneDto>(entity);
+        entityDto.CreatedAt = DateTime.Now;
+        return await Repository.CreateAsync(entity, cancellationToken);
+    }
+}
+```
