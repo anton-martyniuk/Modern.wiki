@@ -16,23 +16,23 @@ public interface IAirplaneService : IModernService<AirplaneDto, AirplaneDbo, lon
 {
 }
 
-public class AirplaneService : ModernService<AirplaneDto, AirplaneDbo, long>, IAirplaneService
+public class AirplaneService : ModernService<AirplaneDto, AirplaneDbo, long, IModernRepository<AirplaneDbo, long>>, IAirplaneService
 {
     private readonly IMapper _mapper;
 
-    public AirplaneService(IModernRepository<AirplaneDbo, long> repository, ILogger<AirplaneService<TEntityDto, TEntityDbo, TId, TRepository>> logger, IMapper mapper)
+    public AirplaneService(IModernRepository<AirplaneDbo, long> repository, ILogger<AirplaneService> logger, IMapper mapper)
         : base(repository, logger)
     {
         _mapper = mapper;
     }
 
     // Override MapToDbo
-    protected virtual TEntityDbo MapToDbo(TEntityDto entityDto) => _mapper.Map<TEntityDbo>(entityDto);
+    protected override AirplaneDbo MapToDbo(AirplaneDto entityDto) => _mapper.Map<AirplaneDbo>(entityDto);
 
     // Override MapToDto
-    protected virtual TEntityDto MapToDto(TEntityDbo entityDbo) => _mapper.Map<TEntityDto>(entityDbo);
+    protected override AirplaneDto MapToDto(AirplaneDbo entityDbo) => _mapper.Map<AirplaneDto>(entityDbo);
     
-    // Override CreateAsync to select existing Airplane Model
+    // Override CreateAsync
     public override async Task<AirplaneDbo> CreateAsync(AirplaneDto entity, CancellationToken cancellationToken = default)
     {
         var entityDto = _mapper.Map<AirplaneDto>(entity);
