@@ -16,7 +16,6 @@
 6. [Repositories for SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 * [EF Core](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(EF-Core))
 * [Dapper](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-SQL-databases-(Dapper))
-* [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
 
 7. [Repositories for NO SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
@@ -32,7 +31,7 @@
 * [How to use](https://github.com/anton-martyniuk/modern/wiki/Services-in-memory)
 * [Query data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-Query-data)
 * [Create, Update, Delete data](https://github.com/anton-martyniuk/modern/wiki/In-Memory-Service-CRUD-Data)
-// TODO: override in-memory service
+* [Override service](https://github.com/anton-martyniuk/Modern/wiki/In-Memory-Services-inheritance)
 
 10. [CQRS](https://github.com/anton-martyniuk/modern/wiki/CQRS)
 * [Without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
