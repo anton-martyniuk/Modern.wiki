@@ -34,8 +34,8 @@
 * [Override service](https://github.com/anton-martyniuk/Modern/wiki/In-Memory-Services-inheritance)
 
 10. [CQRS](https://github.com/anton-martyniuk/modern/wiki/CQRS)
-* [Without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
-* [With caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-with-caching)
+* [How to use without caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-without-caching)
+* [How to use with caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-with-caching)
 
 11. [Controllers](https://github.com/anton-martyniuk/modern/wiki/Controllers)
 * [With and without caching](https://github.com/anton-martyniuk/modern/wiki/Controllers-with-and-without-caching)
