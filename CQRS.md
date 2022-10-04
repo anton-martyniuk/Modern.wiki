@@ -1,4 +1,10 @@
-Modern generic CQRS consist of Commands and Queries.
+The following Modern CQRS Commands and Queries are available:
+* Commands and Queries without Cache
+* Commands and Queries with Cache
+* In Memory Commands and Queries
+
+Queries provide methods to query data from the repository. Commands provide methods to insert, update, delete data in the repository.
+
 CQRS has the following Queries:
 ```csharp
 GetAllQuery<TEntityDto, TId>() : IRequest<List<TEntityDto>>
