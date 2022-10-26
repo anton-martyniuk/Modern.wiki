@@ -1,6 +1,6 @@
 Modern generic services are flexible, easily changeable and extendable. New methods can be added to service as well as each method can be overriden.
 
-Inherite from the following interfaces:
+Inherit from the following interfaces:
 ```csharp
 IModernCrudService<TEntityDto, TId>
 IModernQueryService<TEntityDto, TEntityDbo, TId>
