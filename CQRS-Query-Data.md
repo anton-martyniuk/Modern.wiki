@@ -1,4 +1,4 @@
-CQRS has the following Queries used for querying data:
+CQRS has the following **Queries** used for querying data:
 * GetByIdQuery
 * TryGetByIdQuery
 * GetAllQuery
