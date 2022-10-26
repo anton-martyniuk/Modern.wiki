@@ -48,6 +48,8 @@ var entity = await _mediator.Send(new GetByIdQuery(1));
 var nullableEntity = await _mediator.Send(new TryGetByIdQuery(1));
 ```
 
+---
+
 CQRS has the following Query to **get all entities**:
 ```csharp
 /// <summary>
@@ -65,6 +67,8 @@ Example:
 ```csharp
 var entities = await _mediator.Send(new GetAllQuery());
 ```
+
+---
 
 CQRS has the following Queries to **get count of entities**:
 ```csharp
@@ -99,6 +103,8 @@ var entities = await _mediator.Send(new GetCountAllQuery());
 var entities = await _mediator.Send(new GetCountQuery(x => x.Price > 500));
 ```
 
+---
+
 CQRS has the following Query to **check entity for existence**:
 ```csharp
 /// <summary>
@@ -116,6 +122,8 @@ Example:
 ```csharp
 var exists = await _mediator.Send(new GetExistsQuery(x => x.City == "London"));
 ```
+
+---
 
 CQRS has the following Queries to **get one entity**:
 ```csharp
@@ -153,6 +161,8 @@ Example:
 var firstEntity = await _mediator.Send(new GetFirstOrDefaultQuery(x => x.City == "London"));
 var singleEntity = await _mediator.Send(new GetSingleOrDefaultQuery(x => x.City == "London"));
 ```
+
+---
 
 CQRS has the following Queries to **get multiple entities**:
 ```csharp
