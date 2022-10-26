@@ -38,7 +38,7 @@
 * [How to use with caching](https://github.com/anton-martyniuk/modern/wiki/CQRS-with-caching)
 * [Query data](https://github.com/anton-martyniuk/Modern/wiki/CQRS-Query-Data)
 * [Create, Update, Delete data](https://github.com/anton-martyniuk/Modern/wiki/CQRS-CRUD-Data)
-* [TODO: Override service](TODO)
+* [Custom handlers](https://github.com/anton-martyniuk/Modern/wiki/CQRS-custom-handlers)
 
 11. [Controllers](https://github.com/anton-martyniuk/modern/wiki/Controllers)
 * [With and without caching](https://github.com/anton-martyniuk/modern/wiki/Controllers-with-and-without-caching)
