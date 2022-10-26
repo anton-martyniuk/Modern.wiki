@@ -46,6 +46,8 @@ var entity = await service.GetByIdAsync(1);
 var nullableEntity = await service.TryGetByIdAsync(1);
 ```
 
+---
+
 `IModernQueryService<TEntityDto, TEntityDbo, TId>` has the following method to **get all entities**:
 ```csharp
 /// <summary>
@@ -94,6 +96,8 @@ var entities = await service.CountAsync();
 var entities = await service.CountAsync(x => x.Price > 500);
 ```
 
+---
+
 `IModernQueryService<TEntityDto, TEntityDbo, TId>` has the following method to **check entity for existence**:
 ```csharp
 /// <summary>
@@ -111,6 +115,8 @@ Example:
 ```csharp
 var exists = await service.ExistsAsync(x => x.City == "London");
 ```
+
+---
 
 `IModernQueryService<TEntityDto, TEntityDbo, TId>` has the following methods to **get one entity**:
 ```csharp
@@ -147,6 +153,8 @@ var firstEntity = await service.FirstOrDefaultAsync(x => x.City == "London");
 var singleEntity = await service.SingleOrDefaultAsync(x => x.City == "London");
 ```
 
+---
+
 `IModernQueryService<TEntityDto, TEntityDbo, TId>` has the following methods to **get multiple entities**:
 ```csharp
 /// <summary>
@@ -179,6 +187,8 @@ Example:
 var entities = await service.WhereAsync(x => x.Country == "USA");
 var pagedResult = await service.WhereAsync(x => x.Country == "USA", 2, 50);
 ```
+
+---
 
 `IModernQueryService<TEntityDto, TEntityDbo, TId>` has a special method that **returns IQueryable**:
 ```csharp
