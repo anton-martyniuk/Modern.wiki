@@ -166,11 +166,11 @@ Example:
 ```csharp
 
 // Delete single entity by id
-var updatedEntity = await repository.DeleteAsync(1);
+var isDeleted = await repository.DeleteAsync(1);
 
 // Delete single entity by id and return it
-var updatedEntity = await repository.DeleteAndReturnAsync(1);
+var deletedEntity = await repository.DeleteAndReturnAsync(1);
 
 // Delete multiple entities by ids
-var updatedEntities = await repository.DeleteAsync(new List<int> { 1, 5, 10 });
+var isAllDeleted = await repository.DeleteAsync(new List<int> { 1, 5, 10 });
 ```
