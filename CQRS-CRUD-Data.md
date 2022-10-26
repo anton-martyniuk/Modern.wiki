@@ -37,7 +37,6 @@ public record CreateEntitiesCommand<TEntityDto>(List<TEntityDto> Entities) : IRe
 
 Example:
 ```csharp
-
 // Create single entity
 var createdEntity = await _mediator.Send(new CreateEntityCommand(
    new Airplane
@@ -107,7 +106,6 @@ public record UpdateEntityByActionCommand<TEntityDto, TId>(TId Id, Action<TEntit
 
 Example:
 ```csharp
-
 // Update single entity by id
 var updatedEntity = await _mediator.Send(new UpdateEntityCommand(airplaneEntity.Id, airplaneEntity));
 
@@ -165,7 +163,6 @@ Both `DeleteEntityCommand` and `DeleteEntitiesCommand` for deletion of single an
 
 Example:
 ```csharp
-
 // Delete single entity by id
 await _mediator.Send(new DeleteEntityCommand(1));
 
