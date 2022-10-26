@@ -10,7 +10,7 @@ CQRS has the following **Queries** used for querying data:
 * GetWhereQuery
 * GetWherePagedQuery
 
-List of template parameters:
+**List of template parameters:**
 * `TEntityDto` is a type of entity returned from the service
 * `TEntityDbo` is a type of entity contained in the repository
 * `TId` is a type of the entity's identifier (mainly primary key)
