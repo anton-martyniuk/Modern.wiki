@@ -137,7 +137,7 @@ Task<TEntityDto?> SingleOrDefaultAsync(Expression<Func<TEntityDbo, bool>> predic
 ```
 
 Both methods retrieve an entity by the given filtering expression.\
-The main difference between them is that `FirstOrDefaultAsync` methods retrieves the first entity found in the data store, while `SingleOrDefaultAsync` check if items exists twice in the data store to make sure entity is contained only once.
+The main difference between them is that `FirstOrDefaultAsync` methods retrieves the first entity found in the data store, while `SingleOrDefaultAsync` checks if items exists twice in the data store to make sure entity is contained only once.
 
 :warning: `SingleOrDefaultAsync` performs full scan (or full index scan) of the database table (or collection) to make sure entity is contained only once. While `FirstOrDefaultAsync` stops scanning the database when a first matching entity is found.
 
