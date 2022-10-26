@@ -1,6 +1,6 @@
 If needed a custom Modern generic CQRS Query and Command handlers can be created.
 
-Lets have a look at example of custom Query handler for a regular `GetByIdQueryHandler`:
+Lets have a look at example of custom Query handler for a regular `GetByIdQuery`:
 ```csharp
 /// <summary>
 /// The mediator query handler that returns an entity with the given id
@@ -72,7 +72,7 @@ public class GetByIdQueryHandler<TEntityDto, TEntityDbo, TId, TRepository> :
 }
 ```
 
-Lets have a look at example of custom Query handler for a `GetByIdQueryHandler` with caching support:
+Lets have a look at example of custom Query handler for a `GetByIdQuery` with caching support:
 ```csharp
 /// <summary>
 /// The mediator query handler that returns an entity with the given id
