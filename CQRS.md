@@ -3,7 +3,13 @@ The following Modern CQRS Commands and Queries are available:
 * Commands and Queries with Cache
 * In Memory Commands and Queries
 
-Queries provide methods to query data from the repository. Commands provide methods to insert, update, delete data in the repository.
+Queries are used to query data from the repository.\
+Commands are used to insert, update, delete data in the repository.
+
+**CQRS with Cache** return data from the **cache** when using `GetByIdQuery`, `TryGetByIdQuery` queries.\
+Create, update, delete commands with Caching support - add items into cache, update and delete them accordingly.
+
+**In Memory CQRS** provides commands to query data from the in-memory cache. In-memory Commands provides methods to insert, update, delete data in the repository and in the in-memory cache.
 
 CQRS has the following Queries:
 ```csharp
