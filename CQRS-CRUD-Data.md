@@ -10,7 +10,6 @@ CQRS has the following **Commands** used for Create, Update and Delete data:
 
 **List of template parameters:**
 * `TEntityDto` is a type of entity returned from the service
-* `TEntityDbo` is a type of entity contained in the repository
 * `TId` is a type of the entity's identifier (mainly primary key)
 ---
 
