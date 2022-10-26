@@ -49,6 +49,8 @@ var nullableEntity = await repository.TryGetByIdAsync(1);
 var entityWithProduct = await _repository.GetByIdAsync(1, new EntityIncludeQuery(x => x.Product));
 ```
 
+---
+
 `IModernQueryRepository<TEntity, TId>` has the following method to **get all entities**:
 ```csharp
 /// <summary>
@@ -66,6 +68,8 @@ Example:
 ```csharp
 var entities = await repository.GetAllAsync();
 ```
+
+---
 
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get count of entities**:
 ```csharp
@@ -100,6 +104,8 @@ var entities = await repository.CountAsync();
 var entities = await repository.CountAsync(x => x.Price > 500);
 ```
 
+---
+
 `IModernQueryRepository<TEntity, TId>` has the following method to **check entity for existence**:
 ```csharp
 /// <summary>
@@ -118,6 +124,8 @@ Example:
 ```csharp
 var exists = await repository.ExistsAsync(x => x.City == "London");
 ```
+
+---
 
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get one entity**:
 ```csharp
@@ -156,6 +164,8 @@ var firstEntity = await repository.FirstOrDefaultAsync(x => x.City == "London");
 var singleEntity = await repository.SingleOrDefaultAsync(x => x.City == "London");
 ```
 
+---
+
 `IModernQueryRepository<TEntity, TId>` has the following methods to **get multiple entities**:
 ```csharp
 /// <summary>
@@ -190,6 +200,8 @@ Example:
 var entities = await repository.WhereAsync(x => x.Country == "USA");
 var pagedResult = await repository.WhereAsync(x => x.Country == "USA", 2, 50);
 ```
+
+---
 
 `IModernQueryRepository<TEntity, TId>` has a special method that **returns IQueryable**:
 ```csharp
