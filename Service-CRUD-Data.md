@@ -60,6 +60,8 @@ var createdEntities = await service.CreateAsync(new List<Airplane>
 });
 ```
 
+---
+
 `IModernCrudService<TEntityDto, TId>` has the following methods to **update entities**:
 ```csharp
 /// <summary>
@@ -116,6 +118,8 @@ var updatedEntity = await service.UpdateAsync(1, airplane =>
 // Update multiple entities
 var updatedEntities = await service.UpdateAsync(airplaneEntities);
 ```
+
+---
 
 `IModernCrudService<TEntityDto, TId>` has the following methods to **delete entities**:
 ```csharp
