@@ -39,7 +39,7 @@ Task<TEntityDto> GetByIdAsync(TId id, CancellationToken cancellationToken = defa
 Task<TEntityDto?> TryGetByIdAsync(TId id, CancellationToken cancellationToken = default);
 ```
 
-The main difference between them is that `GetByIdAsync` methods throws `EntityNotFoundException` when entity is not found in the in-memory cache, while `TryGetByIdAsync` returns `null` when entity is not found.
+The main difference between them is that `GetByIdAsync` method throws `EntityNotFoundException` when entity is not found in the in-memory cache, while `TryGetByIdAsync` returns `null` when entity is not found.
 
 Example:
 ```csharp
@@ -137,7 +137,7 @@ Task<TEntityDto?> SingleOrDefaultAsync(Func<TEntityDto, bool> predicate, Cancell
 ```
 
 Both methods retrieve an entity by the given filtering expression.\
-The main difference between them is that `FirstOrDefaultAsync` methods retrieves the first entity found in the in-memory cache, while `SingleOrDefaultAsync` checks if items exists twice in the in-memory cache to make sure entity is contained only once.
+The main difference between them is that `FirstOrDefaultAsync` method retrieves the first entity found in the in-memory cache, while `SingleOrDefaultAsync` checks if items exists twice in the in-memory cache to make sure entity is contained only once.
 
 :warning: `SingleOrDefaultAsync` performs full scan (or full index scan) of the in-memory cache to make sure entity is contained only once. While `FirstOrDefaultAsync` stops scanning the in-memory cache when a first matching entity is found.
 
