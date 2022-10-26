@@ -60,6 +60,8 @@ var createdEntities = await repository.CreateAsync(new List<Airplane>
 });
 ```
 
+---
+
 `IModernCrudRepository<TEntity, TId>` has the following methods to **update entities**:
 ```csharp
 /// <summary>
@@ -116,6 +118,8 @@ var updatedEntity = await repository.UpdateAsync(1, airplane =>
 // Update multiple entities
 var updatedEntities = await repository.UpdateAsync(airplaneEntities);
 ```
+
+---
 
 `IModernCrudRepository<TEntity, TId>` has the following methods to **delete entities**:
 ```csharp
