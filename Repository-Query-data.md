@@ -37,7 +37,7 @@ Task<TEntity> GetByIdAsync(TId id, EntityIncludeQuery<TEntity>? includeQuery = n
 Task<TEntity?> TryGetByIdAsync(TId id, EntityIncludeQuery<TEntity>? includeQuery = null, CancellationToken cancellationToken = default);
 ```
 
-The main difference between them is that `GetByIdAsync` methods throws `EntityNotFoundException` when entity is not found in the data store, while `TryGetByIdAsync` returns `null` when entity is not found.
+The main difference between them is that `GetByIdAsync` method throws `EntityNotFoundException` when entity is not found in the data store, while `TryGetByIdAsync` returns `null` when entity is not found.
 
 `EntityIncludeQuery<TEntity>` is an expression that describes included entities. Refer to a specific repository implementation to see if this expression is supported.
 
@@ -146,7 +146,7 @@ Task<TEntity?> SingleOrDefaultAsync(Expression<Func<TEntity, bool>> predicate, E
 ```
 
 Both methods retrieve an entity by the given filtering expression.\
-The main difference between them is that `FirstOrDefaultAsync` methods retrieves the first entity found in the data store, while `SingleOrDefaultAsync` checks if items exists twice in the data store to make sure entity is contained only once.
+The main difference between them is that `FirstOrDefaultAsync` method retrieves the first entity found in the data store, while `SingleOrDefaultAsync` checks if items exists twice in the data store to make sure entity is contained only once.
 
 :warning: `SingleOrDefaultAsync` performs full scan (or full index scan) of the database table (or collection) to make sure entity is contained only once. While `FirstOrDefaultAsync` stops scanning the database when a first matching entity is found.
 
