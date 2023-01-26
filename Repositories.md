@@ -5,6 +5,7 @@ The following repositories for SQL databases ORMS are available:
 
 The following repositories for No SQL databases are available: 
 * MongoDB
+* LiteDB
 
 All mentioned above repositories implement `IModernRepository<TEntity, TId>` interface, which in order inherits from 2 interfaces: `IModernQueryRepository<TEntity, TId>` and `IModernCrudRepository<TEntity, TId>`.
 
