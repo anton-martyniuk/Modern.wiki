@@ -19,6 +19,7 @@
 
 7. [Repositories for NO SQL databases](https://github.com/anton-martyniuk/modern/wiki/Repositories)
 * [MongoDB](https://github.com/anton-martyniuk/modern/wiki/Repositories-for-No-SQL-databases-(MongoDB))
+* [LiteDB](https://github.com/anton-martyniuk/Modern/wiki/Repositories-for-No-SQL-databases-(LiteDB))
 
 8. [Services](https://github.com/anton-martyniuk/modern/wiki/Services)
 * [How to use without caching](https://github.com/anton-martyniuk/modern/wiki/Services-without-caching)
