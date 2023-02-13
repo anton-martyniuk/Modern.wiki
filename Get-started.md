@@ -1,9 +1,11 @@
-First, select and install the needed Nuget packages !!!\
-Lets consider the following example: repository, service and controller.
-Install the following Nuget packages:
+To build a complete CRUD Api install the following Nuget packages:
 * Modern.Repositories.EFCore.DependencyInjection
 * Modern.Services.DataStore.DependencyInjection
 * Modern.Controllers.DataStore.DependencyInjection
+
+Create entities, mapping, EF Core DbContexts and models for the API.\
+No need to create a repositories, services, controllers or CQRS queries and commands.\
+All these will be created by Modern tools.
 
 Register the Modern builder in DI and add the following components:
 ```csharp
