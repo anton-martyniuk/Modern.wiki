@@ -1,4 +1,4 @@
-Modern generic repositories for SQL databases are built on top of 2 most popular ORM frameworks: **EF Core** and **Dapper**.
+Modern generic repositories for SQL databases are built on top of the following ORM frameworks: **EF Core** and **Dapper**.
 To use **EF Core** repository install the `Modern.Repositories.EFCore.DependencyInjection` Nuget package and register it within Modern builder in DI:
 ```csharp
 builder.Services
