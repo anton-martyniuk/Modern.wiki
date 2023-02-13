@@ -1,8 +1,8 @@
 ### List of Modern components :bookmark_tabs:
 
 * [Repositories](#repositories)
-* [Repositories for SQL databases](#repositories-for-sql-databases)
-* [Repositories for NoSQL databases](#repositories-for-no-sql-databases)
+  * [Repositories for SQL databases](#repositories-for-sql-databases)
+  * [Repositories for NoSQL databases](#repositories-for-no-sql-databases)
 * [Services](#services)
 * [Services with caching](#services-with-caching)
 * [Services In Memory](#services-in-memory)
